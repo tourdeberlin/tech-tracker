@@ -17,29 +17,13 @@
       <h2 class="heading">Ваш прогресс</h2>
       <div class="progress">
         <div class="progress-bar">
-          <div class="progress-value"></div>
+          <div class="progress-value" id="progress"></div>
         </div>
       </div>
 
-      <div class="row">
-        <div class="card">
-          <h3>HTML</h3>
-        </div>
-        <div class="card">
-          <h3>CSS</h3>
-        </div>
-        <div class="card">
-          <h3>JavaScript</h3>
-        </div>
-        <div class="card">
-          <h3>Git</h3>
-        </div>
-        <div class="card">
-          <h3>React</h3>
-        </div>
-      </div>
+      <div class="row" id="content"></div>
 
-      <form class="form">
+      <form class="form" id="form">
         <h2 class="heading">Добавить технологию</h2>
         <div class="form-control">
           <label for="title">Название</label>
@@ -51,7 +35,7 @@
           />
         </div>
         <div class="form-control">
-          <label for="description">Название</label>
+          <label for="description">Описание</label>
           <input
             type="text"
             id="description"
@@ -61,29 +45,13 @@
         </div>
         <button type="submit" class="btn">Создать</button>
       </form>
-
-      <div class="modal" id="modal">
-        <h2>JavaScript</h2>
-        <p>
-          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quod, totam.
-          Voluptas nulla aperiam dolorem exercitationem consectetur voluptatum
-          dolore quis, voluptates ab iure labore illo fugit asperiores incidunt
-          at repellendus assumenda necessitatibus ratione aliquid. Maxime, ipsum
-          nemo. Commodi harum ut assumenda officiis quae. Cupiditate est
-          sapiente blanditiis? Natus, illo? Laboriosam natus porro nemo soluta
-          aperiam aspernatur! Reprehenderit, assumenda aperiam quod qui tenetur
-          nulla perferendis pariatur quaerat nostrum quos nemo, optio in
-          quibusdam eligendi enim molestiae, harum sint et impedit dolorem.
-          Officiis, suscipit. 
-        </p>
-      </div>
-      <hr>
-      <div>
-        <input type="checkbox" id="done">
-        <label for="done">Выучил</label>
-      </div>
     </div>
-    <div class="modal-backdrop"></div>
+
+    <div class="modal" id="modal">
+      
+    </div>
+
+    <div class="modal-backdrop" id="backdrop"></div>
 
     <script src="app.js"></script>
   </body>
